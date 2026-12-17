@@ -1262,3 +1262,124 @@ header {
     padding: 75px 40px 25px;
   }
 }
+@media (min-width: 992px) {
+  header {
+    padding: 12px 40px;
+    background: #ffffff;
+  }
+
+  .menu-icon {
+    display: none;
+  }
+
+  .desktop-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .desktop-nav .nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 36px;
+  }
+
+  .desktop-nav .nav-links li a {
+    position: relative;
+    text-decoration: none;
+    color: #111827;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    padding: 8px 2px;
+    transition: color 0.25s ease;
+  }
+
+  .desktop-nav .nav-links li a:hover,
+  .desktop-nav .nav-links li a.active {
+    color: #0b2347;
+  }
+
+  /* Green Underline Indicator */
+  .desktop-nav .nav-links li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background-color: #22a614;
+    border-radius: 2px;
+    transition: width 0.25s ease;
+  }
+
+  .desktop-nav .nav-links li a:hover::after,
+  .desktop-nav .nav-links li a.active::after {
+    width: 100%;
+  }
+
+  .desktop-actions {
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #062147;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    box-shadow: 0 4px 12px rgba(6, 33, 71, 0.2);
+    transition: background-color 0.25s ease, transform 0.25s ease;
+  }
+
+  .nav-pill-btn:hover {
+    background-color: #0c356e;
+    transform: translateY(-1px);
+  }
+
+  .hero-content h1 {
+    font-size: 58px;
+  }
+
+  .hero-content p {
+    font-size: 18px;
+  }
+
+  .products-section,
+  .about-section,
+  .contact-section {
+    padding: 85px 40px;
+  }
+
+  .products-title,
+  .about-title,
+  .contact-title {
+    font-size: 34px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr 1.1fr;
+    gap: 55px;
+  }
+
+  .about-img {
+    height: 420px;
+  }
+
+  .footer {
+    padding: 75px 40px 25px;
+  }
+}
