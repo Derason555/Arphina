@@ -46,3 +46,35 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 });
+// ==========================================
+  // 3. DESKTOP NAV ACTIVE LINK ON CLICK & SCROLL
+  // ==========================================
+  const navLinks = document.querySelectorAll(".desktop-nav .nav-links a");
+  const sections = document.querySelectorAll("section[id]");
+
+  function setActiveNavLink(id) {
+    navLinks.forEach(function (link) {
+      link.classList.toggle("active", link.getAttribute("href") === "#" + id);
+    });
+  }
+
+  navLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
+      const targetId = this.getAttribute("href").replace("#", "");
+      setActiveNavLink(targetId);
+    });
+  });
+
+  window.addEventListener("scroll", function () {
+    const scrollPos = window.scrollY + 140;
+
+    sections.forEach(function (section) {
+      const top = section.offsetTop;
+      const height = section.offsetHeight;
+      const id = section.getAttribute("id");
+
+      if (scrollPos >= top && scrollPos < top + height) {
+        setActiveNavLink(id);
+      }
+    });
+  });
