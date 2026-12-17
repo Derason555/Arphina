@@ -36,7 +36,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // Auto-close mobile menu when a link inside it is clicked
   if (mobileMenu) {
     const mobileLinks = mobileMenu.querySelectorAll("a");
     mobileLinks.forEach(function (link) {
@@ -45,8 +44,8 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
   }
-});
-// ==========================================
+
+  // ==========================================
   // 3. DESKTOP NAV ACTIVE LINK ON CLICK & SCROLL
   // ==========================================
   const navLinks = document.querySelectorAll(".desktop-nav .nav-links a");
@@ -78,3 +77,4 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   });
+});
