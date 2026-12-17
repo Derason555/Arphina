@@ -24,12 +24,11 @@
       </div>
     </div>
   </div>
-
-  <!-- Header -->
+<!-- Header -->
   <header>
     <div class="container">
 
-      <!-- Logo -->
+      <!-- Left: Logo -->
       <a href="#home" class="logo">
         <img src="logo 1.jpg" alt="Arphina Logo">
         <div class="logo-text">
@@ -38,21 +37,24 @@
         </div>
       </a>
 
-      <!-- Desktop Navigation (Hidden on Mobile) -->
-      <nav class="desktop-nav">
-        <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#products">Products</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
+      <!-- Center & Right: Desktop Navigation (Shown on Desktop) -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="active">HOME</a></li>
+          <li><a href="#products">PRODUCTS</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#contact">CONTACT</a></li>
         </ul>
-        <a href="https://wa.me/2349047238081?text=Hello%20Arphina,%20I%20want%20to%20make%20an%20order."
-           target="_blank" class="desktop-order-btn">
-          <i class="fa-solid fa-cart-shopping"></i> Order Now
-        </a>
       </nav>
 
-      <!-- Mobile Menu Icon (Hidden on Desktop) -->
+      <div class="desktop-actions">
+        <a href="https://wa.me/2349047238081?text=Hello%20Arphina,%20I%20want%20to%20make%20an%20order."
+           target="_blank" class="nav-pill-btn">
+          <i class="fa-solid fa-cart-shopping"></i> ORDER NOW
+        </a>
+      </div>
+
+      <!-- Mobile Menu Icon (Shown on Mobile) -->
       <div class="menu-icon" id="menu-btn" aria-label="Open menu">
         <span></span>
         <span></span>
